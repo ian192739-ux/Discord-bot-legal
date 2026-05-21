@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificación de Rol - Bot de Discord</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            line-height: 1.6;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container {
+            background-color: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+        h1 {
+            color: #7289DA;
+            margin-bottom: 20px;
+            font-size: 2em;
+        }
+        .status {
+            font-size: 1.2em;
+            margin: 20px 0;
+            padding: 15px;
+            border-radius: 10px;
+            background-color: #e8f5e9;
+            color: #2e7d32;
+        }
+        .info {
+            background-color: #f5f5f5;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+            text-align: left;
+        }
+        .info h3 {
+            color: #7289DA;
+            margin-top: 0;
+        }
+        .emoji {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+        .footer {
+            margin-top: 30px;
+            color: #666;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="emoji">✅</div>
+        <h1>Verificación de Rol Exitosa</h1>
+        
+        <div class="status">
+            <strong>Estado:</strong> Verificación completada
+        </div>
+        
+        <div class="info">
+            <h3>📋 Información de Verificación</h3>
+            <p>Este endpoint es utilizado por Discord para verificar que los usuarios cumplen con los requisitos necesarios para obtener roles vinculados a la aplicación.</p>
+            
+            <h3>🔒 Seguridad</h3>
+            <p>La verificación se realiza de forma segura y solo se procesa cuando es solicitada por servidores autorizados de Discord.</p>
+            
+            <h3>⚡ Requisitos</h3>
+            <ul>
+                <li>Usuario debe estar en un servidor donde está el bot</li>
+                <li>Usuario debe tener nivel mínimo requerido (configurable)</li>
+                <li>Usuario debe cumplir con las reglas del servidor</li>
+            </ul>
+        </div>
+        
+        <div class="footer">
+            <p>Bot de Discord v1.0.0 | Sistema de Verificación de Roles</p>
+        </div>
+    </div>
+</body>
+</html>
